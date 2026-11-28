@@ -1,5 +1,7 @@
 # Phase 1 — Linux Internals, C & DSA Fundamentals
 
+> Cola de trabajo: [`TASKS.md`](TASKS.md).
+
 This phase covers the absolute foundations of systems programming. By working with C, manual memory management, and Unix system calls, you will demystify how hardware executes code and how the operating system manages resources.
 
 > **Re-baseline (2026-08):** Phase 1 was extended to ~4.5 months (Jun 14 – Oct 18 2026). The weekly recovery plan (S0–S10) is below.

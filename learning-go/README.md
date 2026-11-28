@@ -1,5 +1,7 @@
 # Go Track — Fase 2 (Go just-in-time, orientado a `taskapi`)
 
+> Cola de trabajo: [`TASKS.md`](TASKS.md).
+
 > **Cockpit de estudio de Go.** El objetivo no es "terminar un temario de Go": es tener `taskapi v1` funcionando y desplegada al final de F2 y saber defender cada línea. Go se aprende **construyendo**, no en un bloque de teoría previa.
 
 - **Módulo:** `learning-go` (un único `go.mod` en esta carpeta).
