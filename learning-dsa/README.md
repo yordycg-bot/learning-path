@@ -1,5 +1,7 @@
 # DSA Track — Data Structures & Algorithms (C & Go)
 
+> Cola de trabajo: [`TASKS.md`](TASKS.md).
+
 > **Cockpit de Estudio Autónomo.** El objetivo central es dominar el **criterio de selección**: dado un problema, reconocer qué estructura de datos corresponde y por qué (acceso, inserción, memoria, orden, complejidad Big-O y _cache locality_).
 
 ---
