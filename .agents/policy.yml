@@ -1,0 +1,11 @@
+version: 1
+base: main
+remote: fork
+integrate: direct
+# No-Spoonfeeding: `learning-*/` y `projects/` no son T1 nunca. El agente mantiene
+# horario y fuentes; la estrategia y los ejercicios son del autor.
+t1:
+  - calendario.md
+  - docs/SOURCES.md
+limits: { lines: 60, files: 3 }
+checks: []
