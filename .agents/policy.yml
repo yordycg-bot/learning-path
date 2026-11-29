@@ -1,6 +1,6 @@
 version: 1
 base: main
-remote: fork
+remote: upstream
 integrate: direct
 # No-Spoonfeeding: `learning-*/` y `projects/` no son T1 nunca. El agente mantiene
 # horario y fuentes; la estrategia y los ejercicios son del autor.
