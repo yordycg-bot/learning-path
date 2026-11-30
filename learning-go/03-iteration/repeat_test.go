@@ -1,31 +1,51 @@
 package iteration
 
-import "testing"
+import (
+	"fmt"
+	"testing"
+)
 
 func TestRepeat(t *testing.T) {
-	repeated := Repeat("a")
-	expected := "aaaaa"
+	t.Run("repeat 0 time", func(t *testing.T) {
+		got := Repeat("a", 0)
+		want := ""
+		assertCorrectMessage(t, got, want)
+	})
+	t.Run("repeat 1 time", func(t *testing.T) {
+		got := Repeat("a", 1)
+		want := "a"
+		assertCorrectMessage(t, got, want)
+	})
+	t.Run("repeat 3 times", func(t *testing.T) {
+		got := Repeat("ab", 3)
+		want := "ababab"
+		assertCorrectMessage(t, got, want)
+	})
+	t.Run("repeat 5 times", func(t *testing.T) {
+		got := Repeat("yor", 5)
+		want := "yoryoryoryoryor"
+		assertCorrectMessage(t, got, want)
+	})
+}
 
-	if repeated != expected {
-		t.Errorf("expected %q but got %q", expected, repeated)
+func assertCorrectMessage(t testing.TB, got, want string) {
+	t.Helper()
+	if got != want {
+		t.Errorf("got %q want %q", got, want)
 	}
 }
 
-// Benchamark
-// - Caracteristica muy similar a los test en Go.
-// - `*testing.B` nos da acceso a la funcion `Loop()`.
-// - `Loop()`: Retorna true siempre que el punto de referencia continue ejecutandose.
-// - `b.N`: Contiene el numero total de iteraciones.
-// - `go test -bench=.`: Ejecutar un benchmark.
-// - `ns/op`: x nanosegundos por operacion. (Depende el equipo)
-// - `go test -bench=. -benchmem`: Bandera que retorna informacion sobre la asignacion de memoria.
-// - `B/op`: Numero de bytes asignado por iteracion.
-// - `allocs/op`: Numero de memoria asignada por iteracion
 func BenchmarkRepeat(b *testing.B) {
 	//... setup ...
 	for b.Loop() {
 		//... code to measure ...
-		Repeat("a")
+		Repeat("a", 5)
 	}
 	//... cleanup ...
+}
+
+func ExampleRepeat() {
+	repeated := Repeat("y", 10)
+	fmt.Println(repeated)
+	// Output: yyyyyyyyyy
 }
